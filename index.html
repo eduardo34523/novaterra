@@ -1,0 +1,1133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Comunidade Terra Viva | Zona Rural de Alagoinhas</title>
+
+<meta name="description"
+content="Portal oficial da Comunidade Terra Viva de Alagoinhas, Bahia. Agricultura familiar, turismo rural, projetos sociais e desenvolvimento sustentável.">
+
+<meta name="keywords"
+content="comunidade rural, agricultura familiar, turismo rural, Alagoinhas, Bahia, ecovila">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<style>
+
+:root{
+ --green-900:#17361e;
+ --green-800:#20492a;
+ --green-700:#2f6b3d;
+ --green-500:#5c9b64;
+ --earth:#9b6a44;
+ --cream:#f8f5ee;
+ --text:#1d2d20;
+ --gray:#667067;
+ --white:#ffffff;
+ --shadow:0 10px 30px rgba(0,0,0,.08);
+ --radius:24px;
+}
+
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+html{
+ scroll-behavior:smooth;
+}
+
+body{
+ font-family:'Poppins',sans-serif;
+ background:var(--cream);
+ color:var(--text);
+ line-height:1.6;
+}
+
+.container{
+ width:min(1200px,90%);
+ margin:auto;
+}
+
+header{
+ position:fixed;
+ top:0;
+ width:100%;
+ z-index:999;
+ backdrop-filter:blur(14px);
+ background:rgba(20,30,20,.75);
+ border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.navbar{
+ height:90px;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+}
+
+.logo{
+ color:#fff;
+ font-size:28px;
+ font-weight:800;
+}
+
+.logo span{
+ color:#79d187;
+}
+
+nav{
+ display:flex;
+ gap:24px;
+}
+
+nav a{
+ color:#fff;
+ text-decoration:none;
+ font-weight:500;
+ transition:.3s;
+}
+
+nav a:hover{
+ opacity:.75;
+}
+
+.nav-buttons{
+ display:flex;
+ gap:14px;
+}
+
+.btn{
+ border:none;
+ cursor:pointer;
+ border-radius:999px;
+ padding:14px 24px;
+ font-weight:600;
+ transition:.3s;
+}
+
+.btn-primary{
+ background:var(--green-700);
+ color:white;
+}
+
+.btn-primary:hover{
+ transform:translateY(-2px);
+}
+
+.btn-outline{
+ background:transparent;
+ border:2px solid white;
+ color:white;
+}
+
+.hero{
+ min-height:100vh;
+ display:flex;
+ align-items:center;
+ position:relative;
+ color:white;
+ background:
+ linear-gradient(
+ rgba(0,0,0,.55),
+ rgba(0,0,0,.55)
+ ),
+ url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1800&q=80');
+ background-size:cover;
+ background-position:center;
+}
+
+.hero-content{
+ max-width:800px;
+}
+
+.badge{
+ display:inline-block;
+ background:rgba(255,255,255,.15);
+ border:1px solid rgba(255,255,255,.2);
+ padding:12px 18px;
+ border-radius:999px;
+ margin-bottom:25px;
+ backdrop-filter:blur(10px);
+}
+
+.hero h1{
+ font-size:72px;
+ line-height:1.1;
+ margin-bottom:20px;
+}
+
+.hero p{
+ font-size:20px;
+ max-width:650px;
+ margin-bottom:35px;
+}
+
+.hero-buttons{
+ display:flex;
+ gap:20px;
+ flex-wrap:wrap;
+ margin-bottom:60px;
+}
+
+.stats{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:20px;
+}
+
+.stat-card{
+ background:rgba(255,255,255,.12);
+ border:1px solid rgba(255,255,255,.2);
+ border-radius:24px;
+ backdrop-filter:blur(10px);
+ padding:28px;
+}
+
+.stat-card h2{
+ font-size:38px;
+}
+
+.section{
+ padding:120px 0;
+}
+
+.section-title{
+ text-align:center;
+ margin-bottom:70px;
+}
+
+.section-title h2{
+ font-size:52px;
+ color:var(--green-700);
+ margin-bottom:14px;
+}
+
+.section-title p{
+ color:var(--gray);
+ max-width:650px;
+ margin:auto;
+}
+
+.grid-3{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:30px;
+}
+
+.card{
+ background:white;
+ border-radius:var(--radius);
+ padding:40px;
+ box-shadow:var(--shadow);
+ transition:.3s;
+}
+
+.card:hover{
+ transform:translateY(-8px);
+}
+
+.card h3{
+ margin:20px 0 10px;
+ font-size:26px;
+}
+
+.card p{
+ color:var(--gray);
+}
+
+.products-grid{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:30px;
+}
+
+.product{
+ background:white;
+ border-radius:28px;
+ overflow:hidden;
+ box-shadow:var(--shadow);
+ transition:.3s;
+}
+
+.product:hover{
+ transform:translateY(-8px);
+}
+
+.product img{
+ width:100%;
+ height:260px;
+ object-fit:cover;
+}
+
+.product-body{
+ padding:25px;
+}
+
+.product-body h3{
+ margin-bottom:10px;
+}
+
+.price{
+ color:var(--green-700);
+ font-size:28px;
+ font-weight:700;
+ margin-bottom:20px;
+}
+
+.product button{
+ width:100%;
+ background:var(--green-700);
+ border:none;
+ color:white;
+ padding:16px;
+ border-radius:16px;
+ cursor:pointer;
+}
+
+footer{
+ background:#142018;
+ color:white;
+ padding:80px 0;
+ text-align:center;
+}
+
+@media(max-width:992px){
+
+.hero h1{
+ font-size:48px;
+}
+
+.stats,
+.grid-3,
+.products-grid{
+ grid-template-columns:1fr 1fr;
+}
+
+nav{
+ display:none;
+}
+
+}
+
+@media(max-width:768px){
+
+.stats,
+.grid-3,
+.products-grid{
+ grid-template-columns:1fr;
+}
+
+.hero h1{
+ font-size:40px;
+}
+
+.hero{
+ text-align:center;
+}
+
+.hero-buttons{
+ justify-content:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container navbar">
+
+<div class="logo">
+Terra<span>Viva</span>
+</div>
+
+<nav>
+<a href="#sobre">Sobre</a>
+<a href="#produtos">Produtos</a>
+<a href="#turismo">Turismo</a>
+<a href="#eventos">Eventos</a>
+<a href="#faq">FAQ</a>
+<a href="#contato">Contato</a>
+</nav>
+
+<div class="nav-buttons">
+<button class="btn btn-outline">
+WhatsApp
+</button>
+
+<button class="btn btn-primary">
+Área do Morador
+</button>
+</div>
+
+</div>
+</header>
+
+<section class="hero">
+
+<div class="container">
+
+<div class="hero-content">
+
+<div class="badge">
+🌿 Agricultura Familiar • Turismo Rural • Sustentabilidade
+</div>
+
+<h1>
+Comunidade Terra Viva
+de Alagoinhas
+</h1>
+
+<p>
+Um portal rural moderno que conecta agricultura,
+turismo, comunidade, sustentabilidade e inovação
+na zona rural da Bahia.
+</p>
+
+<div class="hero-buttons">
+
+<button class="btn btn-primary">
+Conhecer Comunidade
+</button>
+
+<button class="btn btn-outline">
+Falar no WhatsApp
+</button>
+
+</div>
+
+<div class="stats">
+
+<div class="stat-card">
+<h2>150+</h2>
+<p>Famílias</p>
+</div>
+
+<div class="stat-card">
+<h2>35</h2>
+<p>Hectares cultivados</p>
+</div>
+
+<div class="stat-card">
+<h2>18</h2>
+<p>Projetos sociais</p>
+</div>
+
+<div class="stat-card">
+<h2>20t</h2>
+<p>Produção mensal</p>
+</div>
+
+</div>
+
+</div>
+</div>
+</section>
+<!-- SOBRE -->
+<section class="section" id="sobre">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Sobre a Comunidade</h2>
+
+<p>
+A Comunidade Terra Viva conecta agricultura familiar,
+produção sustentável, inclusão social e turismo rural
+na zona rural de Alagoinhas.
+</p>
+</div>
+
+<div class="grid-3">
+
+<div class="card">
+<h3>🌱 Missão</h3>
+
+<p>
+Fortalecer a agricultura familiar, gerar renda,
+promover inclusão social e criar oportunidades
+para famílias rurais.
+</p>
+</div>
+
+<div class="card">
+<h3>🌾 Visão</h3>
+
+<p>
+Ser referência em sustentabilidade rural,
+ecoturismo e desenvolvimento comunitário
+na Bahia.
+</p>
+</div>
+
+<div class="card">
+<h3>🤝 Valores</h3>
+
+<p>
+Cooperação, respeito ao meio ambiente,
+trabalho coletivo, tradição e inovação.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- AGRICULTURA -->
+<section class="section" id="agricultura">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Agricultura Familiar</h2>
+
+<p>
+Produção sustentável com alimentos cultivados
+pela comunidade.
+</p>
+
+</div>
+
+<div class="grid-3">
+
+<div class="card">
+<h3>🥬 Hortaliças Orgânicas</h3>
+
+<p>
+Cultivo natural de verduras e legumes
+sem uso excessivo de químicos.
+</p>
+</div>
+
+<div class="card">
+<h3>🍯 Mel Artesanal</h3>
+
+<p>
+Produção local de mel puro e derivados
+da apicultura comunitária.
+</p>
+</div>
+
+<div class="card">
+<h3>🥚 Produção Rural</h3>
+
+<p>
+Ovos caipiras, farinha, frutas e alimentos
+regionais produzidos localmente.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PRODUTOS -->
+<section class="section" id="produtos">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Produtos da Comunidade</h2>
+
+<p>
+Produtos naturais cultivados e produzidos
+pela agricultura familiar.
+</p>
+
+</div>
+
+<input
+type="text"
+id="search"
+placeholder="Buscar produto..."
+style="
+width:100%;
+padding:18px;
+border-radius:18px;
+border:none;
+box-shadow:var(--shadow);
+margin-bottom:40px;
+font-size:16px;
+"
+/>
+
+<div class="products-grid" id="products"></div>
+
+<div style="
+margin-top:50px;
+background:white;
+padding:40px;
+border-radius:30px;
+box-shadow:var(--shadow);
+">
+
+<h2>🛒 Carrinho</h2>
+
+<ul id="cartList"
+style="
+list-style:none;
+margin-top:20px;
+font-size:18px;
+"></ul>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TURISMO -->
+<section class="section" id="turismo">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Turismo Rural</h2>
+
+<p>
+Experiências autênticas na zona rural
+de Alagoinhas.
+</p>
+
+</div>
+
+<div class="grid-3">
+
+<div class="card">
+<h3>🥾 Trilhas Ecológicas</h3>
+
+<p>
+Passeios em áreas verdes, natureza
+e observação ambiental.
+</p>
+</div>
+
+<div class="card">
+<h3>🏡 Hospedagem Rural</h3>
+
+<p>
+Vivência rural autêntica com conforto
+e cultura local.
+</p>
+</div>
+
+<div class="card">
+<h3>🍛 Gastronomia Baiana</h3>
+
+<p>
+Sabores regionais preparados
+pela comunidade.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- GALERIA -->
+<section class="section">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Galeria da Comunidade</h2>
+
+<p>
+Conheça paisagens e momentos da Terra Viva.
+</p>
+
+</div>
+
+<div class="products-grid">
+
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80"
+style="width:100%;border-radius:24px;height:250px;object-fit:cover;">
+
+<img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=900&q=80"
+style="width:100%;border-radius:24px;height:250px;object-fit:cover;">
+
+<img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=900&q=80"
+style="width:100%;border-radius:24px;height:250px;object-fit:cover;">
+
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80"
+style="width:100%;border-radius:24px;height:250px;object-fit:cover;">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- EVENTOS -->
+<section class="section" id="eventos">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Eventos Comunitários</h2>
+
+<p>
+Atividades, mutirões e encontros da comunidade.
+</p>
+
+</div>
+
+<div class="grid-3">
+
+<div class="card">
+<h3>🌽 Feira Rural</h3>
+<p>Venda de produtos agrícolas locais.</p>
+</div>
+
+<div class="card">
+<h3>🌳 Mutirão Verde</h3>
+<p>Plantio coletivo e preservação ambiental.</p>
+</div>
+
+<div class="card">
+<h3>🎉 Festa Comunitária</h3>
+<p>Cultura, música e gastronomia regional.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- FAQ -->
+<section class="section" id="faq">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Perguntas Frequentes</h2>
+
+<p>
+Dúvidas comuns sobre a comunidade.
+</p>
+</div>
+
+<div class="grid-3">
+
+<div class="card">
+<h3>Como visitar?</h3>
+<p>
+Entre em contato pelo WhatsApp
+para agendar uma visita guiada.
+</p>
+</div>
+
+<div class="card">
+<h3>Posso comprar produtos online?</h3>
+<p>
+Sim. Escolha os produtos e fale
+conosco pelo WhatsApp.
+</p>
+</div>
+
+<div class="card">
+<h3>Aceitam voluntários?</h3>
+<p>
+Sim. Temos ações ambientais,
+sociais e educativas.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- MORADOR -->
+<section class="section" id="morador">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Área do Morador</h2>
+
+<p>
+Acesso rápido a informações da comunidade.
+</p>
+</div>
+
+<div style="
+max-width:600px;
+margin:auto;
+background:white;
+padding:50px;
+border-radius:30px;
+box-shadow:var(--shadow);
+">
+
+<input
+type="text"
+id="user"
+placeholder="Usuário"
+style="
+width:100%;
+padding:18px;
+margin-bottom:20px;
+border-radius:16px;
+border:1px solid #ddd;
+"
+/>
+
+<input
+type="password"
+id="password"
+placeholder="Senha"
+style="
+width:100%;
+padding:18px;
+margin-bottom:20px;
+border-radius:16px;
+border:1px solid #ddd;
+"
+/>
+
+<button
+class="btn btn-primary"
+style="width:100%;"
+onclick="login()"
+>
+Entrar
+</button>
+
+<p
+id="status"
+style="
+margin-top:20px;
+font-weight:600;
+text-align:center;
+">
+</p>
+
+<div
+id="dashboard"
+style="
+display:none;
+margin-top:40px;
+">
+
+<div class="grid-3">
+
+<div class="card">
+<h3>📢 Avisos</h3>
+<p>Reunião comunitária sábado às 18h.</p>
+</div>
+
+<div class="card">
+<h3>📅 Próximos Eventos</h3>
+<p>Mutirão da horta no domingo.</p>
+</div>
+
+<div class="card">
+<h3>📄 Documentos</h3>
+<p>Atas e informações da comunidade.</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTATO -->
+<section class="section" id="contato">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Contato</h2>
+
+<p>
+Fale com a Comunidade Terra Viva.
+</p>
+
+</div>
+
+<div style="
+max-width:700px;
+margin:auto;
+background:white;
+padding:50px;
+border-radius:30px;
+box-shadow:var(--shadow);
+">
+
+<input
+type="text"
+placeholder="Seu nome"
+style="
+width:100%;
+padding:18px;
+margin-bottom:20px;
+border-radius:16px;
+border:1px solid #ddd;
+"
+/>
+
+<input
+type="email"
+placeholder="Seu e-mail"
+style="
+width:100%;
+padding:18px;
+margin-bottom:20px;
+border-radius:16px;
+border:1px solid #ddd;
+"
+/>
+
+<textarea
+placeholder="Mensagem"
+style="
+width:100%;
+height:180px;
+padding:18px;
+border-radius:16px;
+border:1px solid #ddd;
+margin-bottom:20px;
+"></textarea>
+
+<button
+class="btn btn-primary"
+style="width:100%;"
+>
+Enviar Mensagem
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+<div class="container">
+
+<h2 style="margin-bottom:20px;">
+🌿 Comunidade Terra Viva
+</h2>
+
+<p style="
+max-width:700px;
+margin:auto;
+opacity:.8;
+margin-bottom:20px;
+">
+
+Fortalecendo agricultura familiar,
+turismo rural e sustentabilidade
+na zona rural de Alagoinhas.
+
+</p>
+
+<p>
+© 2026 Comunidade Terra Viva
+</p>
+
+</div>
+
+</footer>
+
+<script>
+
+const products = [
+
+{
+name:"Mel Artesanal",
+price:20,
+img:"https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=900&q=80"
+},
+
+{
+name:"Farinha de Mandioca",
+price:15,
+img:"https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=900&q=80"
+},
+
+{
+name:"Ovos Caipiras",
+price:18,
+img:"https://images.unsplash.com/photo-1506976785307-8732e854ad03?auto=format&fit=crop&w=900&q=80"
+},
+
+{
+name:"Alface Orgânica",
+price:8,
+img:"https://images.unsplash.com/photo-1622205313162-be1d5712a43c?auto=format&fit=crop&w=900&q=80"
+}
+
+];
+
+let cart =
+JSON.parse(
+localStorage.getItem("cart")
+) || [];
+
+function renderProducts(){
+
+const container =
+document.getElementById("products");
+
+const search =
+document
+.getElementById("search")
+.value
+.toLowerCase();
+
+container.innerHTML="";
+
+products
+.filter(product =>
+product.name
+.toLowerCase()
+.includes(search)
+)
+
+.forEach(product=>{
+
+container.innerHTML += `
+<div class="product">
+
+<img src="${product.img}">
+
+<div class="product-body">
+
+<h3>${product.name}</h3>
+
+<div class="price">
+R$ ${product.price}
+</div>
+
+<button onclick="addToCart('${product.name}')">
+Adicionar ao carrinho
+</button>
+
+</div>
+
+</div>
+`;
+
+});
+
+}
+
+function addToCart(name){
+
+cart.push(name);
+
+localStorage.setItem(
+"cart",
+JSON.stringify(cart)
+);
+
+updateCart();
+
+}
+
+function updateCart(){
+
+const list =
+document.getElementById("cartList");
+
+list.innerHTML="";
+
+cart.forEach(item=>{
+
+list.innerHTML += `
+<li style="
+padding:14px;
+border-bottom:1px solid #eee;
+">
+${item}
+</li>
+`;
+
+});
+
+}
+
+document
+.getElementById("search")
+.addEventListener(
+"input",
+renderProducts
+);
+
+function login(){
+
+const user =
+document
+.getElementById("user")
+.value;
+
+const password =
+document
+.getElementById("password")
+.value;
+
+if(
+user==="morador"
+&& password==="123456"
+){
+
+document
+.getElementById("status")
+.innerHTML =
+"✅ Login realizado";
+
+document
+.getElementById("dashboard")
+.style.display =
+"block";
+
+}else{
+
+document
+.getElementById("status")
+.innerHTML =
+"❌ Usuário ou senha inválidos";
+
+}
+
+}
+
+renderProducts();
+updateCart();
+
+</script>
+
+</body>
+</html>
